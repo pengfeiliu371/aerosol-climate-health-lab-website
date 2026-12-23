@@ -1,9 +1,12 @@
 import { PageShell } from "./components/SiteChrome";
 import { LabSlideshow } from "./components/LabSlideshow";
+import { ModelPreview } from "./components/ModelPreview";
 import { ScientificText } from "./components/ScientificText";
 import { posts } from "./data/news";
 import { sitePath } from "./lib/sitePath";
 import "./home.css";
+
+const aerosolKinds = [["Dust", "#EDC948"], ["Sea salt", "#4A9BE8"], ["Smoke", "#F2691B"], ["Sulfate", "#D98BB8"], ["Nitrate", "#9A86F2"], ["Other organic matter", "#22B07D"]];
 
 export default function Home() {
   return <PageShell><main>
@@ -23,6 +26,20 @@ export default function Home() {
           <article><span>02</span><h3>Field measurements</h3><p>Measure atmospheric composition and aerosol behavior in real environments.</p></article>
           <article><span>03</span><h3>Atmospheric modeling</h3><p>Connect observations to regional air quality and a changing climate.</p></article>
         </div>
+      </div>
+    </section>
+    <section className="model-preview" aria-labelledby="latte-title">
+      <div className="model-preview-heading">
+        <div><p className="kicker">DEVELOPED IN OUR LAB</p><h2 id="latte-title">LATTE, a new global aerosol model.</h2></div>
+        <p className="model-preview-soon">Coming soon</p>
+      </div>
+      <ModelPreview />
+      <ul className="model-preview-legend" aria-label="Colors of the animation">
+        {aerosolKinds.map(([name, color]) => <li key={name}><span style={{ background: color }} aria-hidden="true" />{name}</li>)}
+      </ul>
+      <div className="model-preview-text">
+        <p><strong>LATTE, the Lagrangian Aerosol Transport and Transformation Engine,</strong> is a model that we are building at Georgia Tech. It follows more than 100 million particles carried by the winds: smoke, dust, sea salt, sulfate, nitrate, and organic matter. Shown here is simulated aerosol optical depth, hour by hour from 24 May to 30 June 2023, when smoke from Canadian wildfires reached New York and, later, Europe.</p>
+        <p className="model-preview-credit">Preliminary results. Meteorology: NASA GMAO GEOS-FP. Fire emissions: GFED5.1. Many process schemes follow GEOS-Chem.</p>
       </div>
     </section>
     <section className="home-news">

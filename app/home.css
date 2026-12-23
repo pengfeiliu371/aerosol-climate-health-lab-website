@@ -249,6 +249,91 @@
   }
 }
 
+.model-preview {
+  padding: clamp(70px, 8vw, 112px) clamp(36px, 6vw, 86px);
+  background: #fff;
+  border-top: 1px solid var(--rule);
+}
+
+.model-preview-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 36px;
+  margin-bottom: clamp(28px, 3vw, 42px);
+}
+
+.model-preview-heading h2 {
+  margin: 14px 0 0;
+  color: var(--navy);
+  font: 500 clamp(40px, 4.7vw, 67px) / 1 "Source Serif 4", serif;
+  letter-spacing: -2px;
+}
+
+.model-preview-soon {
+  flex: none;
+  margin: 0 0 6px;
+  color: var(--gold);
+  font: italic 500 clamp(24px, 2.3vw, 34px) / 1 "Source Serif 4", serif;
+}
+
+.model-preview video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  background: var(--navy);
+  box-shadow: 0 18px 42px rgba(20, 47, 76, 0.16);
+}
+
+.model-preview-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #4f5b61;
+  font-size: 13px;
+}
+
+.model-preview-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.model-preview-legend span {
+  width: 11px;
+  height: 11px;
+}
+
+.model-preview-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 86px);
+  align-items: start;
+  margin-top: 26px;
+}
+
+.model-preview-text p {
+  margin: 0;
+  max-width: 680px;
+  color: #4f5b61;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.model-preview-text strong {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.model-preview-text .model-preview-credit {
+  color: #6b6c66;
+  font-size: 13px;
+}
+
 .home-news {
   padding: clamp(70px, 8vw, 112px) clamp(36px, 6vw, 86px);
   background: #f7f6f1;
@@ -351,6 +436,26 @@
 
   .statement-feature .lab-slideshow {
     max-width: 620px;
+  }
+
+  .model-preview {
+    padding: 60px 24px 64px;
+  }
+
+  .model-preview-heading {
+    display: grid;
+    align-items: start;
+    gap: 16px;
+  }
+
+  .model-preview-heading h2 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+  }
+
+  .model-preview-text {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
 
   .home-news {

@@ -250,7 +250,7 @@
 }
 
 .model-preview {
-  padding: clamp(70px, 8vw, 112px) clamp(36px, 6vw, 86px);
+  padding: clamp(48px, 7vh, 96px) clamp(36px, 6vw, 86px);
   background: #fff;
   border-top: 1px solid var(--rule);
 }
@@ -260,13 +260,13 @@
   justify-content: space-between;
   align-items: end;
   gap: 36px;
-  margin-bottom: clamp(28px, 3vw, 42px);
+  margin-bottom: clamp(22px, 3.4vh, 38px);
 }
 
 .model-preview-heading h2 {
   margin: 14px 0 0;
   color: var(--navy);
-  font: 500 clamp(40px, 4.7vw, 67px) / 1 "Source Serif 4", serif;
+  font: 500 clamp(38px, 3.9vw, 58px) / 1 "Source Serif 4", serif;
   letter-spacing: -2px;
 }
 
@@ -275,6 +275,14 @@
   margin: 0 0 6px;
   color: var(--gold);
   font: italic 500 clamp(24px, 2.3vw, 34px) / 1 "Source Serif 4", serif;
+}
+
+/* The movie beside its text; its width follows the height of the window, so that the whole section fits on one screen. */
+.model-preview-body {
+  display: grid;
+  grid-template-columns: minmax(0, clamp(480px, calc((100svh - 330px) * 2), 1120px)) minmax(280px, 1fr);
+  gap: clamp(32px, 3.6vw, 60px);
+  align-items: start;
 }
 
 .model-preview video {
@@ -310,10 +318,7 @@
 
 .model-preview-text {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: clamp(28px, 6vw, 86px);
-  align-items: start;
-  margin-top: 26px;
+  gap: 20px;
 }
 
 .model-preview-text p {
@@ -453,9 +458,9 @@
     letter-spacing: -1.5px;
   }
 
-  .model-preview-text {
-    grid-template-columns: 1fr;
-    gap: 18px;
+  .model-preview-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
 
   .home-news {

@@ -33,13 +33,17 @@ export default function Home() {
         <div><p className="kicker">DEVELOPED IN OUR LAB</p><h2 id="latte-title">LATTE, a new global aerosol model.</h2></div>
         <p className="model-preview-soon">Coming soon</p>
       </div>
-      <ModelPreview />
-      <ul className="model-preview-legend" aria-label="Colors of the animation">
-        {aerosolKinds.map(([name, color]) => <li key={name}><span style={{ background: color }} aria-hidden="true" />{name}</li>)}
-      </ul>
-      <div className="model-preview-text">
-        <p><strong>LATTE, the Lagrangian Aerosol Transport and Transformation Engine,</strong> is a model that we are building at Georgia Tech. It follows more than 100 million particles carried by the winds: smoke, dust, sea salt, sulfate, nitrate, and organic matter. Shown here is simulated aerosol optical depth, hour by hour from 24 May to 30 June 2023, when smoke from Canadian wildfires reached New York and, later, Europe. The simulation ran on a single GPU, at about three minutes per simulated day.</p>
-        <p className="model-preview-credit">Preliminary results. Meteorology: NASA GMAO GEOS-FP. Fire emissions: GFED5.1. Many process schemes follow GEOS-Chem.</p>
+      <div className="model-preview-body">
+        <div>
+          <ModelPreview />
+          <ul className="model-preview-legend" aria-label="Colors of the animation">
+            {aerosolKinds.map(([name, color]) => <li key={name}><span style={{ background: color }} aria-hidden="true" />{name}</li>)}
+          </ul>
+        </div>
+        <div className="model-preview-text">
+          <p><strong>LATTE, the Lagrangian Aerosol Transport and Transformation Engine,</strong> is a model that we are building at Georgia Tech. It follows more than 100 million particles carried by the winds: smoke, dust, sea salt, sulfate, nitrate, and organic matter. Shown here is simulated aerosol optical depth, hour by hour from 24 May to 30 June 2023, when smoke from Canadian wildfires reached New York and, later, Europe. The simulation ran on a single GPU, at about three minutes per simulated day.</p>
+          <p className="model-preview-credit">Preliminary results. Meteorology: NASA GMAO GEOS-FP. Fire emissions: GFED5.1. Many process schemes follow GEOS-Chem.</p>
+        </div>
       </div>
     </section>
     <section className="home-news">

@@ -38,7 +38,7 @@ export default function Home() {
         {aerosolKinds.map(([name, color]) => <li key={name}><span style={{ background: color }} aria-hidden="true" />{name}</li>)}
       </ul>
       <div className="model-preview-text">
-        <p><strong>LATTE, the Lagrangian Aerosol Transport and Transformation Engine,</strong> is a model that we are building at Georgia Tech. It follows more than 100 million particles carried by the winds: smoke, dust, sea salt, sulfate, nitrate, and organic matter. Shown here is simulated aerosol optical depth, hour by hour from 24 May to 30 June 2023, when smoke from Canadian wildfires reached New York and, later, Europe.</p>
+        <p><strong>LATTE, the Lagrangian Aerosol Transport and Transformation Engine,</strong> is a model that we are building at Georgia Tech. It follows more than 100 million particles carried by the winds: smoke, dust, sea salt, sulfate, nitrate, and organic matter. Shown here is simulated aerosol optical depth, hour by hour from 24 May to 30 June 2023, when smoke from Canadian wildfires reached New York and, later, Europe. The simulation ran on a single GPU, at about three minutes per simulated day.</p>
         <p className="model-preview-credit">Preliminary results. Meteorology: NASA GMAO GEOS-FP. Fire emissions: GFED5.1. Many process schemes follow GEOS-Chem.</p>
       </div>
     </section>
